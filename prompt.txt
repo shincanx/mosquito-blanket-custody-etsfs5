@@ -1,0 +1,8 @@
+Bounty make.fun: The Mosquito That Found You at 3 a.m.
+Slug: u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46
+Entry 3. Deadline 2026-12-23T12:00:00Z.
+Brief: one line, maximum 100 characters, from the mosquito's point of view.
+It must name a precise time, a concrete place in the bedroom, and where it bit you.
+Judul: Blanket Custody
+Teks persis (85/100): 3:12 a.m. by the unplugged fan, I bit your left earlobe; blanket custody is mine now.
+Deliverable wajib repo_url + commit_sha. Tulis entry.txt persis teks di atas.
